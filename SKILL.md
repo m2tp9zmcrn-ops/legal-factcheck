@@ -19,6 +19,10 @@ The verdict rules (primary source first, no upgrading from memory, no invented c
 
 The rules in this skill apply to every factual statement in your output, not only to the verdicts. That includes the Fix column, Attack points, Confirm yourself, the corrected text and any helpful extra you add (a later case, a pinpoint, a recent development, a date). Each such statement must either rest on a source listed in the source log, or be visibly labelled as unverified (for example "reported by LiveLaw, not checked against the order"). A new unsourced fact in the attack points is exactly the kind of error this skill exists to catch.
 
+## Protect confidential material
+
+Petitions and drafts often contain client details. Search only for the law, the reported case and public facts. Do not put a client's name, address, phone number, FIR details or unpublished facts into a web search. Never search for or repeat the identity of a victim of a sexual offence or of a child in a case; if the draft names one, warn the user to check whether the name must be removed before filing or publishing.
+
 ## Workflow
 
 ### 1. Break the input into atomic claims
@@ -55,7 +59,7 @@ Primary sources, roughly in order of preference:
 | State Acts and state amendments to central Acts | India Code's state section; the state's own law or legislative department site; the state Gazette |
 | Constitution text | legislative.gov.in (Constitution of India, updated text, with footnotes naming the amending Acts) |
 | Constitutional amendment Acts | legislative.gov.in; India Code |
-| Constituent Assembly Debates | eparlib.nic.in; the Lok Sabha digital library |
+| Constituent Assembly Debates | eparlib.sansad.in or eparlib.nic.in; the Lok Sabha digital library |
 | Rules and notifications, including commencement and amendment | eGazette (egazette.gov.in); the ministry's website |
 | Debates, Bills, committee reports | sansad.in; eparlib.nic.in (Lok Sabha debates); rsdebate.nic.in |
 | Pending Supreme Court matters | The case status and listed orders on sci.gov.in (SC Observer can point to the right case number) |
@@ -65,7 +69,7 @@ When you fetch a page, read it. Do not rely on a secondary site's snippet, becau
 #### What each kind of source can prove
 
 - **The judgment's own text** (Digital SCR, sci.gov.in, the High Court's site, or a faithful full-text copy such as Indian Kanoon, labelled as a copy) can support any verdict: holdings, quotes, attributions, pinpoints, coram.
-- **An official headnote or reporter's summary** (the SCR headnote, a JUDIS case summary) can support the coram, date, citation and the bare outcome (allowed, dismissed, struck down). It cannot by itself support a verdict on the reasoning, the scope of the holding, a quotation or which judge said what, because headnotes are written by the reporter, not the Court.
+- **An official headnote or reporter's summary** (the SCR headnote, a JUDIS case summary) can support the coram, date, citation, the bare outcome (allowed, dismissed, struck down) and which judges it names as being in the majority or in dissent. Label such a verdict "official headnote". It cannot by itself support a verdict on the reasoning, the scope of the holding, a quotation or what a particular judge said, because headnotes are written by the reporter, not the Court.
 - **Court-published summaries that are not part of the judgment** (the Supreme Court's landmark judgment summaries, press releases, the Court's anniversary pages) are reliable leads but count as secondary for verdicts: use them to find the passage, then read the passage. If you could not read it, the verdict is UNVERIFIED, with the summary noted in the Fix column.
 - **A court order or judgment that mentions a statute** is not the source for that statute's text, section number or commencement date. Use it only to locate the Act.
 
@@ -90,7 +94,7 @@ Many primary sources exist in Hindi or are bilingual: the Gazette, Lok Sabha and
 
 - Read Hindi sources directly when they are the best primary source, and quote them in the original with your English rendering alongside.
 - When the user quotes a judgment or Act in Hindi, or in English translated from Hindi, compare it with the text in the original language and say which language the source was in.
-- Flag a quote that is a translation. Supreme Court translations carry a note that the English version is the authentic one, and under Article 348 English is the language of Supreme Court and High Court judgments and of the authoritative text of central Acts. A quote from a translation should be checked against the English text before it goes into a court filing.
+- Flag a quote that is a translation. Supreme Court translations carry a note that the English version is the authentic one, and Article 348 makes English the default language of Supreme Court and High Court proceedings and of the authoritative text of central Acts. High Courts are not always English-only: Hindi has been authorised in the High Courts of Rajasthan, Uttar Pradesh, Madhya Pradesh and Bihar. Under s. 7 of the Official Languages Act, 1963, a High Court judgment given in Hindi or another authorised language is to be accompanied by an English translation issued under that High Court's authority. So first find out which language the judgment was delivered in. Check a quote from a translation against the original, and for a High Court judgment delivered in Hindi, cite the Hindi original together with the High Court's own English translation.
 - Speeches in Parliament may be in Hindi or another language; the debates record the original. Do not attribute an English wording to a member unless the record gives that wording, or say it is a translation.
 
 ### 3. Compare wording against the source
@@ -123,7 +127,7 @@ For every judgment the text relies on, read the coram and the opinion headings:
 For every case the main argument relies on, check whether it is still good law, systematically and not only when something looks wrong:
 
 - Search the case name together with "overruled", "doubted", "referred to larger bench", "per incuriam" and "distinguished", and with later years.
-- Use Indian Kanoon's list of later judgments citing the case, or the JUDIS citator, to locate later treatment, then read the later judgment itself, not just the snippet.
+- Use Indian Kanoon's list of later judgments citing the case to locate later treatment, then read the later judgment itself, not just the snippet.
 - Check whether the question is now pending before a larger bench (SC Observer and sci.gov.in case status help locate the reference order).
 - Report what you found in the Fix column: "Followed in Y (2021)", "Overruled by Z (2023) on point A", "Referred to a seven-judge bench in W (2024); pending", or "No adverse treatment found, searched <date>". Absence of adverse treatment is a search result, not proof, so say what you searched. Later treatment you found only in secondary sources must be labelled as such, under the sourcing rule.
 - If the case was overruled or doubted on the point the user relies on, the holding claim is WRONG or PARTIAL, whatever the original judgment said.
@@ -142,7 +146,7 @@ An Article's text depends on the date. Arguments about past events, older judgme
 
 - Identify the date the user's argument assumes: the date of the events, of the judgment being discussed, or today.
 - Check the updated text on legislative.gov.in and its footnotes, which name the amending Acts. Read the amending Act itself for what it substituted, inserted or omitted, and when each section came into force (amendment Acts often commence in stages).
-- Flag a quote that gives today's text for an earlier date, or older text as current. Common traps: Article 21A (inserted 2002), Article 31 and the right to property (omitted 1978), Article 300A (inserted by the 44th Amendment, in force 1979), Article 31C (scope cut back after Minerva Mills), Article 368, the Tenth Schedule, and Article 370 (presidential orders of 2019, upheld in 2023).
+- Flag a quote that gives today's text for an earlier date, or older text as current. Never treat the year of an amending Act as the date it took effect. Common traps: Article 21A (inserted by the 86th Amendment Act, 2002, but brought into force years later by notification; verify the date), Article 31 and the right to property (omitted by the 44th Amendment Act, 1978, with effect from 20 June 1979), Article 300A (inserted by the 44th Amendment, in force 1979), Article 31C (scope cut back after Minerva Mills), Article 368, the Tenth Schedule, and Article 370 (presidential orders of 2019, upheld in 2023).
 - For the framers' intent, cite the Constituent Assembly Debates by date and volume, from the official record.
 - Note also any later judgment that struck down or read down an amendment.
 
@@ -150,8 +154,13 @@ An Article's text depends on the date. Arguments about past events, older judgme
 
 Whenever the text cites an IPC, CrPC or Evidence Act section, decide which law governs:
 
-- Offences committed, and proceedings pending, before 1 July 2024 are generally still governed by the old Acts (BNSS s. 531 savings clause). Citing the old section is then correct, but a modern draft should usually give both, e.g. "s. 302 IPC (now s. 103 BNS)".
-- For anything after 1 July 2024, the old section is stale: flag it and give the new one.
+Treat the offence, the procedure and the evidence as three separate questions. The points below are leads: confirm each against the savings clause and the case law before relying on it.
+
+- **Offence.** The date of the offence decides. The IPC governs offences committed before 1 July 2024 (savings clause: BNS s. 358), even if the FIR came later. The BNS governs offences committed on or after that date. For an earlier offence, citing the IPC section is correct, but a modern draft should usually give both, e.g. "s. 302 IPC (now s. 103 BNS)".
+- **Procedure.** The date of the offence does not decide. Under BNSS s. 531(2)(a), an appeal, application, trial, inquiry or investigation pending immediately before 1 July 2024 continues under the CrPC. High Courts have held that an FIR registered on or after that date for an earlier offence is registered under the IPC but investigated under the BNSS.
+- **New filings in old cases.** Several High Courts have required the BNSS for a bail application, petition, appeal or revision filed on or after 1 July 2024, even where the FIR is older. Check the position in the High Court concerned and any later Supreme Court ruling, and say so if it is unsettled.
+- **Evidence.** Check the savings clause of the BSA (s. 170) separately. Do not assume it follows the IPC or CrPC answer.
+- **Commencement.** BNS s. 106(2) was excluded from the 1 July 2024 commencement (S.O. 850(E), 23 February 2024). Check whether it has since been brought into force before treating it as law.
 
 The table below gives common correspondences as **leads only**. Before putting a new section number in a verdict or a Fix, confirm it against the bare Act on India Code or the official correspondence table, because some provisions were split, merged or changed in substance (sedition, IPC s. 124A, has no true equivalent; BNS s. 152 is a different offence).
 
@@ -172,15 +181,17 @@ The table below gives common correspondences as **leads only**. Before putting a
 | Evidence Act 25 / 27 / 32 | BSA 23 / 23 proviso / 26 |
 | Evidence Act 45 / 65B | BSA 39 / 63 |
 
+**Same number, different provision.** Some numbers exist in both the old and new codes with unrelated meanings. Never assume which code is meant from the number alone; ask or use the context. Leads to verify: s. 482 is the High Court's inherent powers in the CrPC but anticipatory bail in the BNSS; s. 144 is urgent prohibitory orders in the CrPC (now BNSS s. 163) but maintenance in the BNSS.
+
 If a section the user cites is not in the table, find it on India Code; never guess a number. Also check for state amendments to the new section.
 
 ### Citation format checks
 
 For every case citation, check both form and identity:
 
-- **Form.** SCC: "(2017) 10 SCC 1" (year in round brackets). AIR: "AIR 1973 SC 1461" (no brackets). SCR: "[1973] Supp. 1 SCR 1" or "[2023] 1 S.C.R. 1" (square brackets). Supreme Court neutral citation: "2023 INSC 1" (from 2023). High Court neutral citations follow each court's own format; check it on that court's site. Flag wrong brackets, a reporter that did not exist in that year, or a volume and page that do not fit the reporter.
+- **Form.** SCC: "(2017) 10 SCC 1" (year in round brackets). AIR: "AIR 1973 SC 1461" (no brackets). SCR: "[1973] Supp. 1 SCR 1" or "[2023] 1 S.C.R. 1" (square brackets). Supreme Court neutral citation: "2023 INSC 1" (launched in 2023, but also allotted retrospectively to reported judgments back to 1950, so do not flag an INSC citation merely because the judgment is older than 2023). High Court neutral citations follow each court's own format; check it on that court's site. Flag wrong brackets, a reporter that did not exist in that year, or a volume and page that do not fit the reporter.
 - **Identity.** Every parallel citation given for one case must point to the same decision: not the review judgment, an interim order, a connected appeal, or the High Court decision below. Confirm the parties and the date match.
-- **Year.** The year in the citation is the reporter year, which can differ from the decision date. Do not mark a citation WRONG for that alone; mark it WRONG only if it points to a different decision or does not exist.
+- **Year.** The year in the citation is the reporter year, which can differ from the decision date. Do not mark a citation WRONG for that alone; mark it WRONG only if it points to a different decision. If no such citation can be found at all, follow "Cases that may not exist".
 - Give the corrected citation in the Fix column only if you saw it on a source this session. Otherwise mark the citation UNVERIFIED and put it in "Confirm yourself".
 
 ### Footnote style check
@@ -201,19 +212,35 @@ Book chapters and articles need consistent citations. After checking substance, 
 
 Choose the verdict from what you actually read in this session. Never upgrade a verdict from memory, even when you are fairly sure. If you know Kesavananda was 7:6 but could not open the judgment, the bench claim is UNVERIFIED, and you can say in the Fix column what to check. Never invent a case name, citation, paragraph number, quote or link to fill a gap. An empty cell with "not found" is useful to the user; a plausible fabrication is dangerous.
 
+#### Cases that may not exist
+
+Drafts written with AI help often contain invented cases. When a case cannot be found:
+
+1. Search the party names (with spelling variants), the citation, and the court with the year, separately.
+2. If the citation opens a different case, mark the citation WRONG and name the case actually there.
+3. If nothing turns up anywhere, the verdict is UNVERIFIED, but write "POSSIBLY INVENTED: no trace found" in the Fix column, list what you searched, and tell the user not to file or publish it until they hold a copy of the judgment. Put it first in Attack points.
+4. Do not say the case is fake. Unreported orders and older High Court decisions may not be online.
+5. Do not swap in a similar real case as if it were the one meant. You may suggest one only if you read it, labelled as a different case.
+
 ### 5. Check time-sensitive facts and date them
 
 Laws, rules, office-holders, the status of pending cases, commencement notifications and the composition of benches change. For each such claim, record the date you checked it. Use today's date, and write it in the Source column in the form "checked 3 Mar 2027".
 
 ## Paywalls
 
-SCC Online, Manupatra, AIR Online and similar databases are paywalled and inaccessible here. Say so plainly once. Any SCC or AIR pinpoint that you could not check against another numbering of the same judgment goes in "Confirm yourself", with the exact citation to look up.
+SCC Online, Manupatra, AIR Online and similar databases are paywalled and inaccessible here. Say so plainly once. Never try to get around a paywall. For each SCC or AIR citation, work through these steps before giving up:
+
+1. **Find the same judgment free.** Search by party names and decision date for its SCR citation or neutral citation (INSC), then read it on Digital SCR, sci.gov.in or Indian Kanoon. Confirm that the parties, date and bench match.
+2. **Check the substance there.** The holding, quotation, author and bench can all be verified from that text. A paywalled SCC report does not make them UNVERIFIED.
+3. **Keep the SCC details separate.** Give the SCC volume, page and paragraph number their own row. The free text may number its paragraphs differently, so never convert or guess an SCC paragraph number. Give the paragraph you did find, e.g. "this passage is at para 30 of the SCR text; SCC paragraph not checked".
+4. **Offer a citation that can be checked.** In the Fix column, suggest adding the SCR or neutral citation beside the SCC one, but only if you saw it on a source this session.
+5. **Ask for the page.** If the SCC paragraph still matters, put it in "Confirm yourself" with the exact citation, and ask the user to paste that paragraph or attach the page if they have access.
 
 ## Output
 
 Use this structure every time in check mode. Put the weakest claims first: WRONG, then PARTIAL, then UNVERIFIED, then VERIFIED. The user needs to see the problems before the confirmations. Do not soften findings, praise the draft or add filler. When a claim is wrong, say what is wrong and what the source actually says.
 
-Open with one or two sentences: the number of problems found (the count of rows that are not VERIFIED) and the single worst one.
+Open with one or two sentences giving two separate counts, errors found (WRONG plus PARTIAL) and claims not confirmed (UNVERIFIED), and the single worst point. Do not call an UNVERIFIED claim an error: it means the source could not be read.
 
 ### 1. Table
 
@@ -253,9 +280,9 @@ End with an appendix listing every source you actually read this session, as an 
 
 ### Final check before you send
 
-1. **Count.** The number of problems in your opening sentence equals the number of rows not marked VERIFIED.
+1. **Count.** The errors in your opening sentence equal the WRONG plus PARTIAL rows, and the unconfirmed claims equal the UNVERIFIED rows.
 2. **Sourcing.** Every fact in the Fix column, Attack points, Confirm yourself and the corrected text is either backed by a source in the log or labelled unverified.
-3. **Verdict basis.** No VERIFIED or WRONG rests only on a headnote (for anything beyond coram, date, citation and outcome), a court summary, or a secondary source.
+3. **Verdict basis.** No VERIFIED or WRONG rests only on a headnote (for anything beyond coram, date, citation, outcome and who was in the majority or dissent), a court summary, or a secondary source.
 4. **Corrected text.** Re-read every changed sentence on its own. It must be grammatical, correctly punctuated and spaced, and must not run two corrections together into one awkward sentence; split it into two sentences if needed.
 
 ## Quick mode
